@@ -1,13 +1,9 @@
-package com.serodev.adventofjava;
+package com.serodev.adventofjava.puzzle;
 
 import java.util.List;
 
 public interface Puzzle {
-    int year();
-
-    int day();
-
-    int part();
+    PuzzleMetadata metadata();
 
     Object solve(List<String> input);
 }
