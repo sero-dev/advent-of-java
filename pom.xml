@@ -37,6 +37,12 @@
 
 		<dependency>
 			<groupId>org.springframework.shell</groupId>
+			<artifactId>spring-shell-starter</artifactId>
+			<version>4.0.4</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.springframework.shell</groupId>
 			<artifactId>spring-shell-starter-jni</artifactId>
 			<version>4.0.4</version>
 		</dependency>
