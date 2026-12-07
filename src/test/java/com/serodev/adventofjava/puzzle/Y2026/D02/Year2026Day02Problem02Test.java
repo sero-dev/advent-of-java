@@ -7,7 +7,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("2026 Day 01 Problem 02")
+@DisplayName("2026 Day 02 Problem 02")
 class Year2026Day02Problem02Test {
 
     private final Year2026Day02Problem02 puzzle = new Year2026Day02Problem02();
